@@ -1,0 +1,21 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+import LoginArchitecture from "../components/login/LoginArchitecture";
+import LoginCard from "../components/login/LoginCard";
+import LoginFlow from "../components/login/LoginFlow";
+---
+
+<BaseLayout title="Gridtor | Iniciar sesión">
+    <main class="min-h-screen bg-slate-950 text-white">
+        <div
+            class="mx-auto flex min-h-screen max-w-7xl items-center justify-between gap-10 px-10"
+        >
+            <LoginFlow client:load />
+
+            <LoginCard client:load />
+
+            <LoginArchitecture client:load />
+        </div>
+    </main>
+</BaseLayout>
